@@ -23,7 +23,7 @@
 		<log4j.version>1.2.17</log4j.version>
 		<sonar.host.url>http://13.204.96.234:9000/</sonar.host.url>
 		<sonar.token>admin</sonar.token>
-		<sonar.token>sqa_f9574dddbd0ebfa2e047de265d02721616a36c4d</sonar.token> 
+		<sonar.token>sqa_16c699a4f966b70e2913cb2d61fcaeb79c1f6793</sonar.token> 
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
@@ -104,7 +104,7 @@
 	    <snapshotRepository>
 	      <id>nexus</id>
 	      <name> Snapshot Nexus Repository </name>
-	      <url>http://13.207.21.217:5450/repository/vickey-web-snapshot/</url>
+	      <url>http://13.207.21.217:5450/repository/vickey-web-app/</url>
 	    </snapshotRepository>
 	    
 	</distributionManagement>
